@@ -44,7 +44,6 @@ Example runs are in `scripts/`:
 
 - `run_seeds.sh`: zero-shot, five folds, seeds 0-2.
 - `run_one_s3.sh`: one-shot, five folds, seeds 0-2.
-- `run_one10.sh`: one-shot, 10 epochs.
 - `run_many10.sh`: many-shot, 10 epochs.
 - `run_many_ablate.sh`: many-shot single-module ablations.
 
