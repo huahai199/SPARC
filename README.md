@@ -65,4 +65,8 @@ merged checkpoint.
 
 ## Figures
 
-`fig2_overall_framework.png`, `fig3_image_module.png`, `fig4_text_module.png`.
+![Overall architecture](figures/fig2_overall_framework.png)
+
+![Image-side module](figures/fig3_image_module.png)
+
+![Text-side module](figures/fig4_text_module.png)
