@@ -75,4 +75,4 @@ merged checkpoint.
 
 This code builds on FETA (Alfassy et al., NeurIPS 2022 Datasets and Benchmarks),
 https://github.com/alfassy/FETA. The data pipeline, CLIP-MIL baseline, and evaluation
-protocol come from that repository; this repository adds the two adaptation modules.
+protocol come from that repository; the initial weights are the released FETA checkpoints.
