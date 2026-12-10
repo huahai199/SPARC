@@ -9,12 +9,6 @@ on automotive repair manuals.
 - Both branches use zero-initialised output projections and sample-wise scalar gates.
   Encoders and BatchNorm statistics stay frozen.
 
-## Prior work
-
-This code builds on FETA (Alfassy et al., NeurIPS 2022 Datasets and Benchmarks),
-https://github.com/alfassy/FETA. The data pipeline, CLIP-MIL baseline, and evaluation
-protocol come from that repository; this repository adds the two adaptation modules.
-
 ## Layout
 
 ```
@@ -76,3 +70,9 @@ merged checkpoint.
 ![Image-side module](figures/fig3_image_module.png)
 
 ![Text-side module](figures/fig4_text_module.png)
+
+## Related work
+
+This code builds on FETA (Alfassy et al., NeurIPS 2022 Datasets and Benchmarks),
+https://github.com/alfassy/FETA. The data pipeline, CLIP-MIL baseline, and evaluation
+protocol come from that repository; this repository adds the two adaptation modules.
