@@ -64,11 +64,11 @@ merged checkpoint.
 
 ## Figures
 
-![Overall architecture](figures/figure2.png)
+![Overall architecture](figures/figure2.jpg)
 
-![Image-side module](figures/figure3.png)
+![Image-side module](figures/figure3.jpg)
 
-![Text-side module](figures/figure4.png)
+![Text-side module](figures/figure4.jpg)
 
 ## Related work
 
